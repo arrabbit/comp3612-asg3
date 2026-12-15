@@ -15,7 +15,7 @@ const readJSONFile = (file) => {
     const jsonPath = path.join(__dirname, '../data', file);
     const jsonData = fs.readFileSync(jsonPath, 'utf8');
     return JSON.parse(jsonData);
-}
+};
 
 const artists = readJSONFile('artists.json');
 const galleries = readJSONFile('galleries.json');

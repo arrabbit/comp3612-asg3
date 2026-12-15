@@ -10,14 +10,14 @@ const helpers = require('./helpers.js');
 const provider = require('./data-provider.js');
 const galleries = provider.galleries;
 
-//return all galleries
+// return all galleries
 const handleAllGalleries = (app) => {
     app.get('/api/galleries', (req, resp) => {
         resp.json(galleries);
     });
 };
 
-//returns all galleries from the specified country
+// returns all galleries from the specified country
 const handleGalleriesByCountry = (app) => {
     app.get('/api/galleries/:country', (req, resp) => {
         const matches = helpers.matchCountry(galleries, 'GalleryCountry', req.params.country);
